@@ -1,23 +1,19 @@
 
 // Question: Predict the output of code that calls fs.readFile(__filename, ...) and, inside its callback, schedules both a zero-delay timer and setImmediate(). Why can this produce a different ordering from placing the same two statements directly in the main module?
-const fs = require("fs");
 
+const fs = require('fs');
 fs.readFile(__filename, () => {
     console.log("Inside I/O callback");
-
     setTimeout(() => {
         console.log("Timer");
-    }, 0);
-
+    }, 3000);
     setImmediate(() => {
         console.log("Immediate");
     });
 });
-
 setTimeout(() => {
     console.log("Main Timer");
-}, 0);
-
+}, 3000);
 setImmediate(() => {
     console.log("Main Immediate");
 });
