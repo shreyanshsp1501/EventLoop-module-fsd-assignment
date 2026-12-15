@@ -22,7 +22,7 @@ setImmediate(() => {
 Here is the output which comes in my terminal.
 // PS C:\Users\15012\OneDrive\Documents\Desktop\fsd assignment-1 Eventloop> node EventLoop.js
 Main Immediate
-// Main Timer
+Main Timer
 // Inside I/O callback
 // Immediate
 // Timer
